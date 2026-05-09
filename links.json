@@ -1,0 +1,132 @@
+[
+    {
+        "Canzone" : "https://youtu.be/xQK0f6wzww8?is=4UjF2vBe6REnBYKQ", 
+        "Location" : "Marsiglia, Francia", 
+        "Maps" : "https://www.google.com/maps/place/Les+Micocouliers,+13014+Marseille,+Francia/@43.3466602,5.3806565,17z/data=!3m1!4b1!4m6!3m5!1s0x12c9c0108b222c05:0x51085ad15de36a00!8m2!3d43.3466602!4d5.3806565!16s%2Fg%2F11fmz2b7b3!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D" 
+    },
+    {
+        "Canzone" : "https://youtu.be/Gqb-CMPbTn0?is=ytuhCNv35YTg8VWp", 
+        "Location" : "Favencia, Barcelona",
+        "Maps" : "https://www.google.com/maps/place/Skatepark+Fav%C3%A8ncia/@41.4432579,2.1710222,17z/data=!3m1!4b1!4m6!3m5!1s0x12a4bd165ebb4f3b:0xad1e595bc8c647df!8m2!3d41.4432579!4d2.1710222!16s%2Fg%2F11bw7ct_69!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/OLwEeexDnkM?is=FI2iAW4-4mtLdsKO", 
+        "Location" : "Athens, Grecia",
+        "Maps" : "https://www.google.com/maps/place/Tecn%C3%B3poli+di+Atene/@37.9782261,23.7136476,17z/data=!3m1!4b1!4m6!3m5!1s0x14a1bcdf88978a8b:0x198e1f6bb95c46b4!8m2!3d37.9782261!4d23.7136476!16s%2Fm%2F04071lc!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/TZh1uMwJZd0?is=Zkxo8hMwN8-eHoqZ", 
+        "Location" : "Parigi, Francia",
+        "Maps" : "https://www.google.com/maps/place/Le+Salon+By+K+salon+f%C3%A9minin/@48.7369452,2.4109654,17z/data=!3m1!4b1!4m6!3m5!1s0x47e6754733b467f7:0xe43e65e06aaf2c3e!8m2!3d48.7369452!4d2.4109654!16s%2Fg%2F11j4kzp6rd!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/jlDmFnskJrs?is=FkcbX0Ko7lRlOipB", 
+        "Location" : "Milano, Italia",
+        "Maps" : "https://www.google.com/maps/place/Centro+sociale+Cantiere/@45.4783496,9.1454723,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c174f7f4ea7d:0xd500a8ba818f6e66!8m2!3d45.4783496!4d9.1454723!16s%2Fg%2F1w96fmf7!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/ykbiekibo4I?is=KiAla2DbNOZsCfpq", 
+        "Location" : "La Rochelle, Francia",
+        "Maps" : "https://www.google.com/maps/place/Le+Gabut,+17000+La+Rochelle,+Francia/@46.1522929,-1.1511463,16z/data=!3m1!4b1!4m6!3m5!1s0x480153b023f59101:0x5789b2d82ad9e41a!8m2!3d46.1548793!4d-1.1517889!16s%2Fg%2F1thl06kl!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/4CaBsDDMFd0?is=3yFF3n6kJI149-Cq", 
+        "Location" : "Poggibonsi, Italia",
+        "Maps" : "https://www.google.com/maps/place/Parco+Giochi/@43.4643881,11.1458813,17z/data=!3m1!4b1!4m6!3m5!1s0x132a3a10c083691f:0x7a7d8e1a5798046c!8m2!3d43.4643881!4d11.1458813!16s%2Fg%2F11c548czb9!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/MlCOdJuRh7Q?is=Ah37Ff18Bh0FKtr1", 
+        "Location" : "Porto, Portogallo",
+        "Maps" : "https://www.google.com/maps/place/Ponte+Dom+Lu%C3%ADs+I/@41.1399589,-8.6094485,17z/data=!3m1!4b1!4m6!3m5!1s0xd2464e75cfd46d3:0xc25b40cf99456aab!8m2!3d41.1399589!4d-8.6094485!16s%2Fm%2F02rdztw!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/GGhKPm18E48?is=Gkuf66LvxKNXQkhg", 
+        "Location" : "Cherleroi, Belgio",
+        "Maps" : "https://www.google.com/maps/place/Aero+44/@50.4730829,4.4577848,17z/data=!3m1!4b1!4m9!3m8!1s0x47c2292438439325:0xd8ccb57830d0d9b7!5m2!4m1!1i2!8m2!3d50.4730829!4d4.4577848!16s%2Fg%2F1tdpfbhq!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/Efum3p97xLQ?is=d5qRr6lJ280TXfvd", 
+        "Location" : "Bologna, Italia",
+        "Maps" : "https://www.google.com/maps/place/Via+del+Pratello,+40122+Bologna+BO/@44.4955202,11.3326805,17z/data=!3m1!4b1!4m6!3m5!1s0x477fd49212932b9d:0x5fb18e8e79f99e69!8m2!3d44.4955202!4d11.3326805!16s%2Fg%2F1tlzz087!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/p5UUkEljUtA?is=Dpkar7O_esj34FhZ", 
+        "Location" : "Lisboa, Portogallo",
+        "Maps" : "https://www.google.com/maps/place/Associa%C3%A7%C3%A3o+Jos%C3%A9+Afonso/@38.7126183,-9.1528522,17z/data=!3m1!4b1!4m6!3m5!1s0xd19337d8c076bd5:0x6496e381f105d292!8m2!3d38.7126183!4d-9.1528522!16s%2Fg%2F11h2cb5lrx?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/vAoClLRQ2Oc?is=I5mZKOpPBiMYf__b", 
+        "Location" : "Roma, Italia",
+        "Maps" : "https://www.google.com/maps/place/%C3%80P+-+Antimafia+Pop+Academy/@41.8569679,12.5716686,17z/data=!3m1!4b1!4m6!3m5!1s0x132589af10f30c09:0x7e4a33eafb9f99b5!8m2!3d41.8569679!4d12.5716686!16s%2Fg%2F11fnbfcm__!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/blyhPk0DkUc?is=T8lGgEG6PdFOYg8W", 
+        "Location" : "Marsiglia, Francia",
+        "Maps" : "https://www.google.com/maps/place//data=!4m2!3m1!1s0x12c9c139a422718d:0xbdbab73f90ba96c?sa=X&ved=1t:8290&ictx=111"
+    }, 
+    {
+        "Canzone" : "https://youtube.com/shorts/R7_W8Vt3SNU?feature=shared", 
+        "Location" : "Londra, Inghilterra",
+        "Maps" : "https://www.google.com/maps/place/Rivington+St,+London,+Regno+Unito/@51.526098,-0.0809901,17z/data=!3m1!4b1!4m6!3m5!1s0x48761cbaa2ad2057:0xe064a97728c8270e!8m2!3d51.526098!4d-0.0809901!16s%2Fg%2F1td12rrs!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/8yjRASbcOKw?is=qVln2-_2Ykf3z070", 
+        "Location" : "Torino, Italia",
+        "Maps" : "https://www.google.com/maps/place/via+Ferdinando+Murazzi+del+po+Buscaglione,+22,+10124+Torino+TO/@45.0652899,7.6984917,17z/data=!3m1!4b1!4m6!3m5!1s0x4788729d9809263d:0x7d9cb925c76f6d57!8m2!3d45.0652899!4d7.6984917!16s%2Fg%2F11scgrwb5_!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/MGtwugt4lUg?is=NK3IZsVStV5OkBOS", 
+        "Location" : "Zaragoza, Spagna",
+        "Maps" : "https://www.google.com/maps/place/C.+de+Alar+del+Rey,+11,+50006+Zaragoza,+Spagna/@41.6430794,-0.8878241,17z/data=!3m1!4b1!4m6!3m5!1s0xd5914dddd91c361:0x11f350cfd62f95f7!8m2!3d41.6430794!4d-0.8878241!16s%2Fg%2F11c26bjjg_!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://www.ilsecoloxix.it/genova/2018/11/11/video/rap_metro_folla_ai_luzzati_per_il_live_di_bresh_e_nader-10014133/", 
+        "Location" : "Genova, Italia",
+        "Maps" : "https://www.google.com/maps/place/Giardini+Luzzati/@44.4053566,8.932255,17z/data=!3m1!4b1!4m6!3m5!1s0x12d343ddb8f14a07:0xfa8398f114bd2b2d!8m2!3d44.4053566!4d8.932255!16s%2Fg%2F11bcclpvcn!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/S-EcUYZZYSs?is=Q41gXtFPuJEeGOz1", 
+        "Location" : "Helsinki, Finlandia",
+        "Maps" : "https://www.google.com/maps/place/Kalasatama,+Helsinki,+Finlandia/@60.1847526,24.9799919,16z/data=!3m1!4b1!4m6!3m5!1s0x469209645c6f494b:0xb8ab7684b8a7ea10!8m2!3d60.1855264!4d24.9797648!16s%2Fg%2F121s4dmv!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/kVt4qnghWio?is=pa0Cq0ajAQfiu97_", 
+        "Location" : "Cadiz, Spagna",
+        "Maps" : "https://www.google.com/maps/place/La+Vi%C3%B1a,+Cadice,+Spagna/@36.5304807,-6.303399,17z/data=!3m1!4b1!4m6!3m5!1s0xd0dd1607166f7f1:0x43d8a59501fb81e5!8m2!3d36.5301383!4d-6.3030369!16s%2Fg%2F1213trz3!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/4TYdQkhfItY?is=EyQB81rTwUBHhWyj", 
+        "Location" : "Birkirkata, Malta",
+        "Maps" : "https://www.google.com/maps/place/Birchircara,+Malta/@35.8958598,14.4651554,15z/data=!3m1!4b1!4m6!3m5!1s0x130e4556512b1db1:0xb420e10cb60ef348!8m2!3d35.8961327!4d14.4644929!16zL20vMDMwbnQ5!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/7FK3-nqOtkA?is=-tXFXtAAtJk-FYhg", 
+        "Location" : "Medina, Tunisia",
+        "Maps" : "https://www.google.com/maps/place/Medina+of+Hammamet/@36.3939781,10.6128904,17z/data=!3m1!4b1!4m6!3m5!1s0x12fd6202743027d7:0x802592cf3225a4b2!8m2!3d36.3939781!4d10.6128904!16s%2Fg%2F1yl48q7wg!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/3cgUlGOxw-4?is=7KTrkQNkSB4ULrVv", 
+        "Location" : "Napoli, Italia",
+        "Maps" : "https://www.google.com/maps/place/Vicolo+della+cultura/@40.8583372,14.2528425,17z/data=!3m1!4b1!4m6!3m5!1s0x133b0995060c0d1f:0x393ea73b7a028bf6!8m2!3d40.8583372!4d14.2528425!16s%2Fg%2F11j1ctr2nx!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/SumF3LaAC9o?is=Mwie5nApfQEMMhoj", 
+        "Location" : "Nicosia, Cipro",
+        "Maps" : "https://www.google.com/maps/place/Border+check+point/@35.1791074,33.3558431,17z/data=!3m1!4b1!4m6!3m5!1s0x14de17bdab4a4c83:0x459531b92b216c6d!8m2!3d35.1791074!4d33.3558431!16s%2Fg%2F11fmvctp5f!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/NkLwHS13a5c?is=y5YlJ6-gP12uRPfH", 
+        "Location" : "Ibiza, Spagna",
+        "Maps" : "https://www.google.com/maps/place/Bora+Bora+Ibiza/@38.8874924,1.4075217,16z/data=!3m1!4b1!4m6!3m5!1s0x1299442dae1e4191:0x3c6feb213ae5f1f2!8m2!3d38.8874924!4d1.4075217!16s%2Fg%2F11g_qrzwv!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://youtu.be/N8WrpwyER6c?feature=shared", 
+        "Location" : "Siena, Italia",
+        "Maps" : "https://www.google.com/maps/place/Teatro+dei+Rinnovati/@43.318316,11.3321996,17z/data=!3m1!4b1!4m6!3m5!1s0x132a2dd9aa38447f:0xf61b1e0525ca4c8f!8m2!3d43.318316!4d11.3321996!16s%2Fg%2F11myvsytyg!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    }, 
+    {
+        "Canzone" : "https://www.instagram.com/reel/CwCKzaiI6Vt/?igsh=M2Q2aWhuaGwxcHhi", 
+        "Location" : "Siena, Italia",
+        "Maps" : "https://maps.app.goo.gl/7xm1iPiHK6A3J8KF9"
+    }
+]
