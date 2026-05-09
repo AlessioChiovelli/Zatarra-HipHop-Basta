@@ -117,7 +117,7 @@ def main() -> int:
     summary_url = args.base_url.rstrip("/") + "/"
     summary = build_qr(summary_url, args.box_size, args.border)
     if args.label:
-        summary = add_label(summary, "Indice completo — Zatarra")
+        summary = add_label(summary, "Posizioni e Canzoni")
     summary_path = out_dir / "00_indice_completo.png"
     summary.save(summary_path)
     print(f"\nIndice generale -> {summary_path.name} ({summary_url})")
